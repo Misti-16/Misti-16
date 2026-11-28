@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**Misti-16/Misti-16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Misti Badhai! 👋
 
-Here are some ideas to get you started:
+🎓 Third-Year B.Tech Data Science Student at KIIT University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about Data Science, Artificial Intelligence and Machine Learning. I enjoy building practical projects that solve real-world problems.
+
+## 🚀 Skills
+- Programming: Python, Java, C
+- Data Science: NumPy, Pandas, Data Analysis
+- AI/ML: Machine Learning, Computer Vision, Object Detection
+- Tools: Jupyter Notebook, VS Code, Git, Streamlit
+
+## 💻 Featured Projects
+
+### 1. AI Object Detection System
+- Real-time object detection using YOLO.
+- Webcam-based detection.
+- Model evaluation using Precision, Recall and AP.
+
+### 2. Landmark Detection
+- Computer vision and image processing.
+- Landmark identification.
+
+### 3. Pet Face Detection
+- AI-based pet face recognition.
+- Image processing and detection.
+
+
+
+## 🎯 Career Interests
+- Data Science
+- Machine Learning
+- AI Engineering
+- Computer Vision
+- Predictive Analytics
+
+## 📫 Connect With Me
+- GitHub: https://github.com/Misti-16
+
+---
+⭐ Always learning, building and improving!
